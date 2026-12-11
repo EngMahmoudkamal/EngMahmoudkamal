@@ -1,40 +1,60 @@
-<div align="center">
+<a href="https://github.com/EngMahmoudkamal"><img src="./assets/header.png" alt="Hey, I'm Mahmoud Kamal. I build calm, careful tools for Windows. Now building NoteHarbor." width="100%"></a>
 
-# Mahmoud Kamal
+I'm an engineering student at **Benha University**. In my spare hours (and a lot of late nights) I build desktop software for Windows.
 
-### Building thoughtful Windows productivity tools.
+I like tools that make ordinary work feel clearer: writing an idea down before it slips away, keeping your notes somewhere sensible, and turning a workflow you already use into an app that's pleasant to open every day.
 
-Engineering student at **Benha University** · Creator of **NoteHarbor**
+---
 
-[My projects](https://github.com/EngMahmoudkamal?tab=repositories) · [Development updates](https://github.com/EngMahmoudkamal?tab=activity)
+### ⛵ What I'm working on
 
-</div>
+**NoteHarbor** is a Windows notebook for handwriting, PDF annotation, structured notes and organizing notebooks on your own machine. It's the project I spend the most time on.
 
-## What I’m building
-
-I’m interested in software that makes everyday work clearer: capturing ideas, organizing information and turning a useful workflow into a comfortable desktop experience.
-
-My current focus is **NoteHarbor**, a Windows notebook for handwriting, PDF annotation, structured notes and local notebook organization.
-
-| Project | Focus | Status |
+| Project | What it is | Where it stands |
 | --- | --- | --- |
-| [NoteHarbor](https://github.com/EngMahmoudkamal/NoteHarbor) | A practical writing and document workspace for Windows | Private development preview; release preparation in progress |
+| [NoteHarbor](https://github.com/EngMahmoudkamal/NoteHarbor) | A writing and document workspace for Windows | 🔒 Private preview. I'm getting it ready for release |
+| [founder-claude-skills](https://github.com/EngMahmoudkamal/founder-claude-skills) | The Claude Code skills I use while building it, shared openly | 🌱 Public and growing |
 
-NoteHarbor is currently private while I improve validation and release preparation. Its repository and downloads will be available to everyone when I decide it is ready for a public preview.
+NoteHarbor stays private until it's tested well enough that I'd trust it with my own notes. When it's ready, the repository and downloads will be public.
 
-## How I approach development
+---
 
-- **Useful workflows first.** Start with a real task, then refine the interface around it.
-- **Care with people’s notes.** Pay attention to saving, backups, import/export and clear data-handling expectations.
-- **Honest releases.** Keep version history, provide checksums and explain what has been tested and what still needs work.
-- **Reviewable changes.** Use focused changes, regression checks and clear documentation.
+### 📝 Things I try to stick to
 
-## Tools and learning
+> **Start from a real task.** I build the workflow first and shape the interface around it, not the other way round.
+>
+> **Treat people's notes with care.** Saving, backups, import/export and being clear about where your data lives aren't extras. They're the job.
+>
+> **Ship honestly.** Each release gets version history and checksums, plus a plain list of what was tested and what still needs work.
+>
+> **Keep changes reviewable.** Small focused commits, regression checks and docs that explain *why*.
 
-For NoteHarbor I work with **Rust**, **JavaScript**, **HTML/CSS**, **Windows/WebView2**, **Git** and **GitHub**. I’m continuing to develop my skills in desktop interaction, testing and reliable application packaging.
+---
 
-I use AI tools as development assistants and review their output as the project maintainer. Acknowledgments include **Codex**, **Claude**, and **Gemini 4 (Argon)**, using the names in my development workflow. These acknowledgments do not imply provider endorsement or independent certification of the app.
+### 🧰 My toolbox
 
-## Follow along
+<p>
+  <img src="https://img.shields.io/badge/Rust-1d2438?style=flat-square&logo=rust&logoColor=f5efe2" alt="Rust">
+  <img src="https://img.shields.io/badge/JavaScript-1d2438?style=flat-square&logo=javascript&logoColor=ffe27a" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML%20%2F%20CSS-1d2438?style=flat-square&logo=html5&logoColor=c4513a" alt="HTML / CSS">
+  <img src="https://img.shields.io/badge/Windows%20%C2%B7%20WebView2-1d2438?style=flat-square&logo=windows&logoColor=7fa6cc" alt="Windows / WebView2">
+  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-1d2438?style=flat-square&logo=github&logoColor=f5efe2" alt="Git and GitHub">
+</p>
 
-You can find my projects and development updates here on [GitHub](https://github.com/EngMahmoudkamal). When NoteHarbor becomes public, its issue tracker will be the place for reproducible bug reports and feature suggestions.
+Right now I'm learning more about desktop interaction design, testing, and packaging apps so that installing them just works.
+
+<details>
+<summary><b>A note on AI tools</b></summary>
+<br>
+
+I use AI tools as development assistants. I read and review what they produce, and as the maintainer I'm responsible for what gets shipped. With thanks to **Codex**, **Claude** and **Gemini 4 (Argon)**, named the way they appear in my workflow. These thanks don't mean any provider endorses or has certified the app.
+
+</details>
+
+---
+
+### 👋 Say hi
+
+My [projects](https://github.com/EngMahmoudkamal?tab=repositories) and [activity](https://github.com/EngMahmoudkamal?tab=activity) are all here on GitHub. Once NoteHarbor is public, its issue tracker is the best place to report bugs you can reproduce or suggest features.
+
+<p align="right"><sub><i>Made with coffee, careful commits, and too many late-night builds.</i></sub></p>
